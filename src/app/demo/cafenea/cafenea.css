@@ -1,0 +1,7 @@
+.cafe {
+  --focus: #a8231a;
+  color-scheme: light;
+  background: #fff;
+  color: #2a1711;
+  font-family: var(--font-cafe), system-ui, sans-serif;
+}

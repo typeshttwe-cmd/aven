@@ -1,0 +1,99 @@
+.barber {
+  --focus: #b3221a;
+  color-scheme: light;
+  background: #dce3e8;
+  color: #121c33;
+}
+
+.barber-title {
+  font-family: var(--font-barber), Impact, sans-serif;
+  font-weight: 850;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.barber-pole {
+  background: repeating-linear-gradient(
+    -45deg,
+    #b3221a 0 48px,
+    #fff 48px 96px,
+    #121c33 96px 144px,
+    #fff 144px 192px
+  );
+  background-size: 100% 271.529px;
+}
+
+.barber-button,
+.barber-button-outline {
+  display: inline-flex;
+  min-height: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #b3221a;
+  padding: 0.75rem 1.5rem;
+  background: #b3221a;
+  color: #fff;
+  font-weight: 700;
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    color 150ms;
+}
+
+.barber-button:hover {
+  border-color: #121c33;
+  background: #121c33;
+}
+
+.barber-button-outline {
+  border-color: #121c33;
+  background: transparent;
+  color: #121c33;
+}
+
+.barber-button-outline:hover {
+  background: #121c33;
+  color: #fff;
+}
+
+.barber-option {
+  border: 2px solid #8b98a5;
+  background: #edf1f3;
+  transition:
+    background-color 150ms,
+    border-color 150ms;
+}
+
+.barber-option:hover {
+  border-color: #121c33;
+}
+
+.barber-option:has(input:checked) {
+  border-color: #121c33;
+  background: #121c33;
+  color: #fff;
+}
+
+.barber-option:has(input:disabled) {
+  border-color: transparent;
+  background: transparent;
+  color: #5c6875;
+  text-decoration: line-through;
+}
+
+.barber-option:has(input:focus-visible) {
+  outline: 3px solid #b3221a;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .barber-pole {
+    animation: barber-pole 14s linear infinite;
+  }
+}
+
+@keyframes barber-pole {
+  to {
+    background-position-y: 271.529px;
+  }
+}
